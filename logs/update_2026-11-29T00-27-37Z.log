@@ -1,0 +1,24 @@
+2026-11-29T00:27:37Z INFO Logging to /tmp/logs/update_2026-11-29T00-27-37Z.log.
+2026-11-29T00:27:37Z INFO Update valid-nwb-file-to-chunk-stats (base directory /tmp).
+2026-11-29T00:27:40Z INFO Processing 18 items (222760 already recorded).
+2026-11-29T00:27:42Z INFO [1/18] 2363c77f-a8c1-4af0-aece-8eb4bbd58475: 118 chunks; 1.8 s; peak memory 383 MiB.
+2026-11-29T00:27:43Z INFO [2/18] 237c7e57-1316-4822-98cf-43db85a03876: 118 chunks; 1.5 s; peak memory 383 MiB.
+2026-11-29T00:27:45Z INFO [3/18] 2394d3d8-43c7-4978-b716-a1d844cf6362: 118 chunks; 1.5 s; peak memory 383 MiB.
+2026-11-29T00:27:46Z INFO [4/18] 23a5090a-b0e3-4adb-8d7e-1a5157d158d6: 119 chunks; 1.5 s; peak memory 383 MiB.
+2026-11-29T00:27:48Z INFO [5/18] 23ae0410-e034-4e8a-874c-bc6afb6cd884: 118 chunks; 1.6 s; peak memory 383 MiB.
+2026-11-29T00:29:02Z INFO [6/18] 2419f0de-f360-401c-a955-260f127a5a7c: 34835 chunks; 74.7 s; peak memory 480 MiB.
+2026-11-29T00:29:04Z INFO [7/18] 27ae3565-1452-4916-b001-175ba22749c7: 118 chunks; 1.5 s; peak memory 480 MiB.
+2026-11-29T00:29:06Z INFO [8/18] 2916691e-f123-4dbb-91d2-a52862068a8b: 118 chunks; 1.5 s; peak memory 480 MiB.
+2026-11-29T00:29:07Z INFO [9/18] 296315da-58db-485e-ada5-2e98a85bb47b: 118 chunks; 1.5 s; peak memory 480 MiB.
+2026-11-29T00:30:11Z INFO [10/18] 3f9bed29-3f7e-4001-a288-a864c4eebc2c: 17607 chunks; 64.2 s; peak memory 577 MiB.
+2026-11-29T00:30:13Z INFO [11/18] 42f873cf-2d61-4497-b89e-262d517b3ca8: 118 chunks; 1.4 s; peak memory 577 MiB.
+2026-11-29T00:30:14Z INFO [12/18] 47c420fd-8faa-43d6-95d2-d8f85dd95d96: 118 chunks; 1.5 s; peak memory 578 MiB.
+2026-11-29T00:30:16Z INFO [13/18] 4aa8814f-0179-4cbe-87db-2e1bf016e78c: 119 chunks; 1.4 s; peak memory 578 MiB.
+2026-11-29T00:33:09Z INFO [14/18] 515d4e10-fc3f-496d-897a-9845e71bf029: 88648 chunks; 172.9 s; peak memory 770 MiB.
+2026-11-29T00:33:10Z INFO [15/18] 5984631d-73af-4042-913b-0350592f9ca5: 117 chunks; 1.5 s; peak memory 770 MiB.
+2026-11-29T00:33:11Z INFO [16/18] 5e8efb02-7752-464b-8c08-f2d26e90d063: 118 chunks; 1.5 s; peak memory 770 MiB.
+2026-11-29T00:33:13Z INFO [17/18] 61205862-7715-4a5e-95bc-a191a401fdc8: 118 chunks; 1.5 s; peak memory 770 MiB.
+2026-11-29T00:33:14Z INFO [18/18] 706870ea-90f4-45f6-9344-031f1a61dedb: 118 chunks; 1.4 s; peak memory 770 MiB.
+2026-11-29T00:33:15Z INFO Wrote 222778 records to /tmp/derivatives/valid_nwb_file_to_chunk_stats.zarr (18 new, 0 failed) in 5.6 min (peak memory 823 MiB).
+2026-11-29T00:33:15Z INFO Batch summary: considered=18 new=18 failed=0 left=0 stopped=none
+2026-11-29T00:33:15Z INFO Progress: 222,715 of 222,715 candidates recorded (100.0%).
