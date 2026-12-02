@@ -1,0 +1,6 @@
+2026-12-02T08:50:23Z INFO Logging to /tmp/logs/update_2026-12-02T08-50-23Z.log.
+2026-12-02T08:50:23Z INFO Update valid-nwb-file-to-chunk-stats (base directory /tmp).
+2026-12-02T08:50:25Z INFO Processing 0 items (225443 already recorded).
+2026-12-02T08:50:25Z INFO Wrote 225443 records to /tmp/derivatives/valid_nwb_file_to_chunk_stats.zarr (0 new, 0 failed) in 0.0 min (peak memory 490 MiB).
+2026-12-02T08:50:25Z INFO Batch summary: considered=0 new=0 failed=0 left=0 stopped=none
+2026-12-02T08:50:25Z INFO Progress: 225,378 of 225,378 candidates recorded (100.0%).
