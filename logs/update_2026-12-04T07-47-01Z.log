@@ -1,0 +1,18 @@
+2026-12-04T07:47:01Z INFO Logging to /tmp/logs/update_2026-12-04T07-47-01Z.log.
+2026-12-04T07:47:01Z INFO Update valid-nwb-file-to-chunk-stats (base directory /tmp).
+2026-12-04T07:47:04Z INFO Processing 12 items (226060 already recorded).
+2026-12-04T07:47:05Z INFO [1/12] 28b20bc4-d6b1-4e58-a5f4-4800b9071087: 118 chunks; 1.2 s; peak memory 388 MiB.
+2026-12-04T07:47:06Z INFO [2/12] 28b47138-7960-4999-b050-2cda193cbfe8: 119 chunks; 0.8 s; peak memory 388 MiB.
+2026-12-04T07:47:07Z INFO [3/12] 28ebdd51-35a8-4563-8faf-62ca918b9aa2: 118 chunks; 1.0 s; peak memory 388 MiB.
+2026-12-04T07:47:08Z INFO [4/12] 2904074a-2576-4f2b-b3c5-75c4f862d4ee: 118 chunks; 1.0 s; peak memory 388 MiB.
+2026-12-04T07:49:30Z INFO [5/12] 2906ab51-c8a8-4134-b2c8-f9ec14c93759: 72784 chunks; 142.4 s; peak memory 604 MiB.
+2026-12-04T07:49:31Z INFO [6/12] 29424ce7-c62e-4a54-be45-ac7f97be3e45: 118 chunks; 0.9 s; peak memory 604 MiB.
+2026-12-04T07:49:32Z INFO [7/12] 29b65542-649a-4b5f-a5f4-c2a94444f7d6: 119 chunks; 0.9 s; peak memory 604 MiB.
+2026-12-04T07:49:33Z INFO [8/12] 29ba8400-15a4-4a70-9d0e-e6086cae0bda: 118 chunks; 1.0 s; peak memory 604 MiB.
+2026-12-04T07:49:34Z INFO [9/12] 29c479b6-957e-4f0e-bd59-9ab3d439291a: 118 chunks; 1.0 s; peak memory 604 MiB.
+2026-12-04T07:49:35Z INFO [10/12] 29da649e-5209-4141-9c97-d9d85010dde5: 118 chunks; 1.1 s; peak memory 604 MiB.
+2026-12-04T07:49:36Z INFO [11/12] 2a808a42-e12a-47ee-80ed-472c3ad4b523: 118 chunks; 1.0 s; peak memory 604 MiB.
+2026-12-04T07:51:14Z INFO [12/12] 2aa6ea63-861f-4f71-888e-331f548d1c26: 52304 chunks; 98.3 s; peak memory 604 MiB.
+2026-12-04T07:51:14Z INFO Wrote 226072 records to /tmp/derivatives/valid_nwb_file_to_chunk_stats.zarr (12 new, 0 failed) in 4.2 min (peak memory 784 MiB).
+2026-12-04T07:51:14Z INFO Batch summary: considered=12 new=12 failed=0 left=0 stopped=none
+2026-12-04T07:51:14Z INFO Progress: 226,004 of 226,004 candidates recorded (100.0%).
